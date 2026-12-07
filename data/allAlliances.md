@@ -1,11 +1,10 @@
 # All Alliances Link
 
-> Complete list of all 11 alliances with links
+> Complete list of all 10 alliances with links
 
 - [Dumb Idiots Gaining Global Authority](/alliance/6af05947f6d148886978a65a)
 - [FAFO](/alliance/6af8c5903fd2dbec091ae186)
 - [FORGE](/alliance/6a80cb6969124c83cce08934)
-- [Maritime Iberian-Latina Federation](/alliance/6a9250a52d7987e3b737be2e)
 - [P.A.S.T.A.](/alliance/6a2965afbc253b28fcf0d1c7)
 - [Placeholder](/alliance/6a2966e8f0f195d344d5158c)
 - [Southern Maritime Defence](/alliance/6a29edc6ee031e842c839766)
